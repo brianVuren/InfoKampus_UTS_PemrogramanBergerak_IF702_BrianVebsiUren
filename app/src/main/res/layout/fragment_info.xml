@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pengumuman Akademik"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Pelaksanaan UTS Semester Ganjil 2026/2027 berlangsung tanggal 7 s/d 20 Desember 2026.
+
+2. Batas pengumpulan lembar jawaban PDF di LMS sesuai jadwal masing-masing mata kuliah.
+
+3. Mahasiswa wajib memastikan link Google Drive / GitHub bersifat publik (open access)."
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:lineSpacingExtra="4dp"
+        android:textColor="#424242" />
+</LinearLayout>

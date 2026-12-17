@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.InfoKampus" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#333333</item>
+        <item name="colorPrimaryVariant">#212121</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#1976D2</item>
+        <item name="android:statusBarColor">#212121</item>
+    </style>
+</resources>
